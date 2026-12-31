@@ -6,7 +6,7 @@
     "categories": "",
     "tags": "",
     "date": "2026-05-28 00:00:00 -0700",
-    "content": "Our new preprint, entitled Efficient Inference for Incremental Causal Effects of Time to Treatment, is now available on arXiv.  This paper substantially extends our previous work published at the Thirteenth International Conference on Learning Representations (ICLR 2025)."
+    "content": "Our new preprint, entitled Efficient Inference for Incremental Causal Effects of Time to Treatment, is now available on arXiv.  This paper substantially extends our previous work published at the Thirteenth International Conference on Learning Representations (ICLR 2025).  The R code accompanying this paper is available on GitHub."
   },
   
   {
@@ -28,7 +28,7 @@
   },
   
   {
-    "title": "Receive Graduate and Professional Student Association Travel Grant Award",
+    "title": "Award: Graduate and Professional Student Association Travel Grant",
     "url": "/posts/GPSA-Travel-Grant-Award/",
     "categories": "",
     "tags": "",
@@ -51,7 +51,16 @@
     "categories": "",
     "tags": "",
     "date": "2025-01-22 00:00:00 -0800",
-    "content": "This paper is published as a conference paper at the Thirteenth International Conference on Learning Representations (ICLR 2025), Singapore.  My collaborator, Andrew Ying, presented a poster entitled Incremental Causal Effect for Time to Treatment Initialization at ICLR 2025, Singapore."
+    "content": "Our paper, entitled Incremental Causal Effect for Time to Treatment Initialization, was published at the Thirteenth International Conference on Learning Representations (ICLR 2025), Singapore.  My collaborator, Andrew Ying, presented a poster of this work at ICLR 2025.  The R code accompanying this paper is available on GitHub."
+  },
+  
+  {
+    "title": "Award: Statistics Department Chair’s List of Academic Achievements",
+    "url": "/posts/Columbia-Chair-List/",
+    "categories": "",
+    "tags": "",
+    "date": "2022-07-07 00:00:00 -0700",
+    "content": "I am honored to have been named to the Statistics Department Chair’s List of Academic Achievements at Columbia University for the 2021–2022 academic year.  I sincerely thank the Department of Statistics at Columbia University for this recognition and the faculty for their guidance and support."
   }
   
 ]

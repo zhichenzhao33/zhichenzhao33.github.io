@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
+<loc>http://localhost:4000/posts/Columbia-Chair-List/</loc>
+<lastmod>2022-07-07T00:00:00-07:00</lastmod>
+</url>
+<url>
 <loc>http://localhost:4000/posts/ICLR-Paper/</loc>
 <lastmod>2025-01-22T00:00:00-08:00</lastmod>
 </url>
@@ -26,19 +30,19 @@
 </url>
 <url>
 <loc>http://localhost:4000/Paper/</loc>
-<lastmod>2026-12-31T08:51:12-08:00</lastmod>
+<lastmod>2026-12-31T09:40:19-08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/Teaching/</loc>
-<lastmod>2026-12-31T08:51:12-08:00</lastmod>
+<lastmod>2026-12-31T09:40:19-08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/Conferences/</loc>
-<lastmod>2026-12-31T08:51:12-08:00</lastmod>
+<lastmod>2026-12-31T09:40:19-08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/timeline/</loc>
-<lastmod>2026-12-31T08:51:12-08:00</lastmod>
+<lastmod>2026-12-31T09:40:19-08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/blog</loc>
@@ -53,6 +57,10 @@
 <url>
 <loc>http://localhost:4000/assets/files/ACIC_Poster_2026.pdf</loc>
 <lastmod>2026-12-31T08:30:50-08:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/assets/files/CV.pdf</loc>
+<lastmod>2026-12-31T09:34:34-08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/assets/files/ICLR_Poster_2025.pdf</loc>

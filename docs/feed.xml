@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>Zhichen Zhao</title>
   <subtitle></subtitle>
-  <updated>2026-12-31T08:51:12-08:00</updated>
+  <updated>2026-12-31T09:40:19-08:00</updated>
   <author>
     <name>Zhichen Zhao</name>
     <uri>http://localhost:4000/</uri>
@@ -36,7 +36,7 @@
     
   
 
-  <summary>Our new preprint, entitled Efficient Inference for Incremental Causal Effects of Time to Treatment, is now available on arXiv.  This paper substantially extends our previous work published at the Thirteenth International Conference on Learning Representations (ICLR 2025).</summary>
+  <summary>Our new preprint, entitled Efficient Inference for Incremental Causal Effects of Time to Treatment, is now available on arXiv.  This paper substantially extends our previous work published at the Thirteenth International Conference on Learning Representations (ICLR 2025).  The R code accompanying this paper is available on GitHub.</summary>
 
   </entry>
 
@@ -86,8 +86,8 @@
 
   
   <entry>
-    <title>Receive Graduate and Professional Student Association Travel Grant Award</title>
-    <link href="http://localhost:4000/posts/GPSA-Travel-Grant-Award/" rel="alternate" type="text/html" title="Receive Graduate and Professional Student Association Travel Grant Award" />
+    <title>Award: Graduate and Professional Student Association Travel Grant</title>
+    <link href="http://localhost:4000/posts/GPSA-Travel-Grant-Award/" rel="alternate" type="text/html" title="Award: Graduate and Professional Student Association Travel Grant" />
     <published>2025-10-27T00:00:00-07:00</published>
   
     <updated>2025-10-27T00:00:00-07:00</updated>
