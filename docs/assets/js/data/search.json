@@ -1,6 +1,24 @@
 [
   
   {
+    "title": "New Preprint: Efficient Inference for Incremental Causal Effects of Time to Treatment",
+    "url": "/posts/Arxiv-Paper/",
+    "categories": "",
+    "tags": "",
+    "date": "2026-05-28 00:00:00 -0700",
+    "content": "Our new preprint, entitled Efficient Inference for Incremental Causal Effects of Time to Treatment, is now available on arXiv.  This paper substantially extends our previous work published at the Thirteenth International Conference on Learning Representations (ICLR 2025)."
+  },
+  
+  {
+    "title": "Conference: ACIC 2026",
+    "url": "/posts/ACIC/",
+    "categories": "",
+    "tags": "",
+    "date": "2026-05-11 00:00:00 -0700",
+    "content": "I was glad to present a poster entitled Efficient Inference on Incremental Causal Effects for Treatment Intensity at the 2026 American Causal Inference Conference (ACIC), Salt Lake City, Utah, USA."
+  },
+  
+  {
     "title": "Conference: IMS-ICSDS 2025",
     "url": "/posts/ICSDS/",
     "categories": "",

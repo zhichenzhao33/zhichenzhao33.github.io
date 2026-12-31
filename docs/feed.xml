@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>Zhichen Zhao</title>
   <subtitle></subtitle>
-  <updated>2026-01-19T16:34:05-08:00</updated>
+  <updated>2026-12-31T08:51:12-08:00</updated>
   <author>
     <name>Zhichen Zhao</name>
     <uri>http://localhost:4000/</uri>
@@ -17,6 +17,50 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>New Preprint: Efficient Inference for Incremental Causal Effects of Time to Treatment</title>
+    <link href="http://localhost:4000/posts/Arxiv-Paper/" rel="alternate" type="text/html" title="New Preprint: Efficient Inference for Incremental Causal Effects of Time to Treatment" />
+    <published>2026-05-28T00:00:00-07:00</published>
+  
+    <updated>2026-05-28T00:00:00-07:00</updated>
+  
+    <id>http://localhost:4000/posts/Arxiv-Paper/</id>
+    <content type="text/html" src="http://localhost:4000/posts/Arxiv-Paper/" />
+    <author>
+      <name>Zhichen Zhao</name>
+    </author>
+
+  
+    
+  
+
+  <summary>Our new preprint, entitled Efficient Inference for Incremental Causal Effects of Time to Treatment, is now available on arXiv.  This paper substantially extends our previous work published at the Thirteenth International Conference on Learning Representations (ICLR 2025).</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Conference: ACIC 2026</title>
+    <link href="http://localhost:4000/posts/ACIC/" rel="alternate" type="text/html" title="Conference: ACIC 2026" />
+    <published>2026-05-11T00:00:00-07:00</published>
+  
+    <updated>2026-05-11T00:00:00-07:00</updated>
+  
+    <id>http://localhost:4000/posts/ACIC/</id>
+    <content type="text/html" src="http://localhost:4000/posts/ACIC/" />
+    <author>
+      <name>Zhichen Zhao</name>
+    </author>
+
+  
+    
+  
+
+  <summary>I was glad to present a poster entitled Efficient Inference on Incremental Causal Effects for Treatment Intensity at the 2026 American Causal Inference Conference (ACIC), Salt Lake City, Utah, USA.</summary>
+
+  </entry>
 
   
   <entry>
@@ -81,28 +125,6 @@
   
 
   <summary>I am glad to present my poster entitled Incremental Causal Effects for Time to Treatment at the Herbert Wertheim School of Public Health and Human Longevity Science’s 2025 Annual Public Health Research Day, San Diego.</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Paper Accepted: Incremental Causal Effect for Time to Treatment Initialization</title>
-    <link href="http://localhost:4000/posts/ICLR-Paper/" rel="alternate" type="text/html" title="Paper Accepted: Incremental Causal Effect for Time to Treatment Initialization" />
-    <published>2025-01-22T00:00:00-08:00</published>
-  
-    <updated>2025-01-22T00:00:00-08:00</updated>
-  
-    <id>http://localhost:4000/posts/ICLR-Paper/</id>
-    <content type="text/html" src="http://localhost:4000/posts/ICLR-Paper/" />
-    <author>
-      <name>Zhichen Zhao</name>
-    </author>
-
-  
-    
-  
-
-  <summary>This paper is published as a conference paper at the Thirteenth International Conference on Learning Representations (ICLR 2025), Singapore.  My collaborator, Andrew Ying, presented a poster entitled Incremental Causal Effect for Time to Treatment Initialization at ICLR 2025, Singapore.</summary>
 
   </entry>
 
