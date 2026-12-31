@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>Zhichen Zhao</title>
   <subtitle></subtitle>
-  <updated>2026-12-31T09:40:19-08:00</updated>
+  <updated>2026-12-31T09:52:41-08:00</updated>
   <author>
     <name>Zhichen Zhao</name>
     <uri>http://localhost:4000/</uri>
@@ -24,7 +24,7 @@
     <link href="http://localhost:4000/posts/Arxiv-Paper/" rel="alternate" type="text/html" title="New Preprint: Efficient Inference for Incremental Causal Effects of Time to Treatment" />
     <published>2026-05-28T00:00:00-07:00</published>
   
-    <updated>2026-05-28T00:00:00-07:00</updated>
+    <updated>2026-12-31T09:45:52-08:00</updated>
   
     <id>http://localhost:4000/posts/Arxiv-Paper/</id>
     <content type="text/html" src="http://localhost:4000/posts/Arxiv-Paper/" />
